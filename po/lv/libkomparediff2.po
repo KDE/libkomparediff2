@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kompare\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2024-10-02 11:38+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +25,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action"
 msgid "&Apply Difference"
-msgstr "&Pielietot atšķirību"
+msgstr "&Lietot atšķirību"
 
 #: modellist.cpp:53
 #, kde-format
@@ -74,8 +75,7 @@ msgid ""
 "<qt>No models or no differences, this file: <b>%1</b>, is not a valid diff "
 "file.</qt>"
 msgstr ""
-"<qt>Šajā datnē nav ne modeļu ne atšķirību: <b>%1</b>, tā nav derīga „diff“ "
-"datne.</qt>"
+"<qt>Nav modeļu vai atšķirību — datne <b>%1</b> nav derīga „diff“ datne.</qt>"
 
 #: modellist.cpp:192
 #, kde-format
@@ -83,7 +83,7 @@ msgid ""
 "<qt>There were problems applying the diff <b>%1</b> to the file <b>%2</b>.</"
 "qt>"
 msgstr ""
-"<qt>Radās problēmas ar „diff“ <b>%1</b> pielietošanu datnei <b>%2</b>.</qt>"
+"<qt>Radās problēmas ar „diff“ <b>%1</b> lietošanu datnei <b>%2</b>.</qt>"
 
 #: modellist.cpp:220
 #, kde-format
@@ -91,7 +91,7 @@ msgid ""
 "<qt>There were problems applying the diff <b>%1</b> to the folder <b>%2</b>."
 "</qt>"
 msgstr ""
-"<qt>Radās problēmas ar „diff“ <b>%1</b> pielietošanu mapei <b>%2</b>.</qt>"
+"<qt>Radās problēmas ar „diff“ <b>%1</b> lietošanu mapei <b>%2</b>.</qt>"
 
 #: modellist.cpp:256 modellist.cpp:520
 #, kde-format
@@ -109,7 +109,7 @@ msgid ""
 "<qt>Could not create destination directory <b>%1</b>.\n"
 "The file has not been saved.</qt>"
 msgstr ""
-"<qt>Neizdevās izveidot mērķa mapi <b>%1</b>.\n"
+"<qt>Neizdevās izveidot galamērķa mapi <b>%1</b>.\n"
 "Datne nav saglabāta.</qt>"
 
 #: modellist.cpp:350
@@ -119,9 +119,9 @@ msgid ""
 "b>. The temporary file is still available under: <b>%2</b>. You can manually "
 "copy it to the right place.</qt>"
 msgstr ""
-"<qt>Neizdevās saglabāt pagaidu datni mērķa vietā <b>%1</b>. Pagaidu datne "
-"joprojām atrodas: <b>%2</b>. Jūs varat to pārkopēt pats uz pareizo vietu.</"
-"qt>"
+"<qt>Neizdevās saglabāt pagaidu datni galamērķa vietā <b>%1</b>. Pagaidu "
+"datne joprojām atrodas: <b>%2</b>. Varat to manuāli nokopēt pareizajā vietā."
+"</qt>"
 
 #: modellist.cpp:429 modellist.cpp:465 modellist.cpp:486
 #, kde-format

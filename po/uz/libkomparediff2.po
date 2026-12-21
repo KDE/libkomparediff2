@@ -1,0 +1,146 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libkomparediff2\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: modellist.cpp:49
+#, kde-format
+msgctxt "@action"
+msgid "&Apply Difference"
+msgstr "Farqni &qöllaş"
+
+#: modellist.cpp:53
+#, kde-format
+msgctxt "@action"
+msgid "Un&apply Difference"
+msgstr "Farqni &bekor qiliş"
+
+#: modellist.cpp:57
+#, kde-format
+msgctxt "@action"
+msgid "App&ly All"
+msgstr "Barçasini &qöllaş"
+
+#: modellist.cpp:61
+#, kde-format
+msgctxt "@action"
+msgid "&Unapply All"
+msgstr "Barçasini &bekor qiliş"
+
+#: modellist.cpp:71
+#, kde-format
+msgctxt "@action"
+msgid "P&revious File"
+msgstr "&Oldingi fayl"
+
+#: modellist.cpp:75
+#, kde-format
+msgctxt "@action"
+msgid "N&ext File"
+msgstr "&Keyingi fayl"
+
+#: modellist.cpp:79
+#, kde-format
+msgctxt "@action"
+msgid "&Previous Difference"
+msgstr "&Oldingi farq"
+
+#: modellist.cpp:83
+#, kde-format
+msgctxt "@action"
+msgid "&Next Difference"
+msgstr "&Keyingi farq"
+
+#: modellist.cpp:183 modellist.cpp:209
+#, kde-format
+msgid ""
+"<qt>No models or no differences, this file: <b>%1</b>, is not a valid diff "
+"file.</qt>"
+msgstr ""
+"<qt>Modellar yoki farqlar yöq, uşbu fayl: <b>%1</b> töğri diff fayli emas.</"
+"qt>"
+
+#: modellist.cpp:192
+#, kde-format
+msgid ""
+"<qt>There were problems applying the diff <b>%1</b> to the file <b>%2</b>.</"
+"qt>"
+msgstr ""
+"<qt><b>%1</b> diff faylini <b>%2</b> fayliga qöllaşda muammolar yuz berdi.</"
+"qt>"
+
+#: modellist.cpp:220
+#, kde-format
+msgid ""
+"<qt>There were problems applying the diff <b>%1</b> to the folder <b>%2</b>."
+"</qt>"
+msgstr ""
+"<qt><b>%1</b> diff faylini <b>%2</b> jildiga qöllaşda muammolar yuz berdi.</"
+"qt>"
+
+#: modellist.cpp:256 modellist.cpp:520
+#, kde-format
+msgid "Could not open a temporary file."
+msgstr "Vaqtinça faylni oçib bölmadi."
+
+#: modellist.cpp:289 modellist.cpp:296
+#, kde-format
+msgid "<qt>Could not write to the temporary file <b>%1</b>, deleting it.</qt>"
+msgstr "<qt><b>%1</b> vaqtinça fayliga yozib bölmadi, u öçirilmoqda.</qt>"
+
+#: modellist.cpp:324
+#, kde-format
+msgid ""
+"<qt>Could not create destination directory <b>%1</b>.\n"
+"The file has not been saved.</qt>"
+msgstr ""
+"<qt><b>%1</b> manzil katalogini yaratib bölmadi.\n"
+"Fayl saqlanmadi.</qt>"
+
+#: modellist.cpp:350
+#, kde-format
+msgid ""
+"<qt>Could not upload the temporary file to the destination location <b>%1</"
+"b>. The temporary file is still available under: <b>%2</b>. You can manually "
+"copy it to the right place.</qt>"
+msgstr ""
+"<qt>Vaqtinça faylni <b>%1</b> manziliga yuklab bölmadi. Vaqtinça fayl hali "
+"ham <b>%2</b> manzilida mavjud. Uni qölda kerakli joyga nusxalaşingiz mumkin."
+"</qt>"
+
+#: modellist.cpp:429 modellist.cpp:465 modellist.cpp:486
+#, kde-format
+msgid "Could not parse diff output."
+msgstr "Diff çiqişini tahlil qilib bölmadi."
+
+#: modellist.cpp:440
+#, kde-format
+msgid "The files are identical."
+msgstr "Fayllar bir xil."
+
+#: modellist.cpp:550
+#, kde-format
+msgid "Could not write to the temporary file."
+msgstr "Vaqtinça faylga yozib bölmadi."
+
+#: modellist.cpp:820
+#, kde-format
+msgid ""
+"The diff is malformed. Some lines could not be parsed and will not be "
+"displayed in the diff view."
+msgstr ""
+"Diff fayli buzilgan. Baʼzi satrlarni tahlil qilib bölmadi va ular diff "
+"körinişida körsatilmaydi."
